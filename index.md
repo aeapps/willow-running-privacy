@@ -26,10 +26,10 @@ Willow Running, called Willow Running Club inside the app, is made by Accessible
 
 ### Your profile
 
-After you sign in, the app asks for:
+After you sign in, the app asks for your date of birth, gender, and an optional phone number, and keeps:
 
-- **First and last name**, shown on the leaderboards. If Google or Apple already gave us your name, the app uses it.
-- **Email address** (required), to identify your account and to contact you if you win a prize.
+- **Your name**, shown on the leaderboards. The app takes it from Google or Apple. If they give no name, the app makes a first name from the start of your email address, or uses Runner. You can change it any time with **Edit** on the Profile screen.
+- **Email address**, from Google or Apple, used to identify your account and to contact you if you win a prize.
 - **Date of birth** (required), to check that you are at least 13 and to place you in an age group.
 - **Gender** (required, female or male), to place you in a leaderboard group.
 - **Phone number** (optional), used only to contact you if you win a prize.
@@ -62,6 +62,7 @@ Other signed-in members can see your public profile:
 - your age and gender group
 - your miles, score, and number of activities, by month and for all time
 - the *Fill in the* username you linked, if any
+- when you joined, when your profile or totals last changed, and when you last opened Updates
 
 Your email address, phone number, date of birth, and list of activities are kept from other members. Your group shows your gender and age range, but your date of birth stays private. We can see all of your information because we run the service, and we use it only for the purposes in this policy.
 
@@ -80,7 +81,7 @@ We do not sell your information, and we do not use it for advertising.
 - **Google Firebase** (Google LLC). Firebase Authentication handles sign-in, and Cloud Firestore stores your profile, activities, and totals. Information travels over encrypted connections, and Google encrypts it when stored.
 - **Google Sign-In and Sign in with Apple** confirm who you are when you sign in.
 - ***Fill in the***, our word game, keeps its leaderboard records in its own Google Firebase project. Willow Running only reads from them. It sends nothing about you to *Fill in the*.
-- **Expo** (650 Industries, Inc.) delivers updates to the app. Each time the app opens, it asks Expo for updates. That request includes a random ID for your copy of the app, your IP address, and the app version, plus error details if an update fails to load. Expo uses these to deliver updates and count installs.
+- **Expo** (650 Industries, Inc.) delivers updates to the app. Each time the app opens or comes back on screen, it asks Expo for updates. That request includes a random ID for your copy of the app, your IP address, and the app version, plus error details if an update fails to load. Expo uses these to deliver updates and count installs.
 
 Your sign-in session is also saved on your phone, so you stay signed in. Google and Expo work for us as service providers, and they may store and process information in the United States and other countries.
 
