@@ -37,8 +37,8 @@
   Once deletion is complete:
 
   - All profile data and activity history is removed immediately from our database.
-  - Server logs that include IP addresses and connection timestamps may be retained for up to 90 days for security and
-  abuse-prevention purposes. These logs are not linked to your identity after the account is deleted.
+  - Google, which runs our servers, keeps short technical logs, such as IP addresses, for a limited time under its own
+  policies. These logs are not linked to your identity after the account is deleted.
 
   ## Questions
 
